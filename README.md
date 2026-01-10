@@ -39,6 +39,11 @@ Agricultural farmers cannot easily monitor crop health across large areas in rea
 
 ![NDVI Portfolio](results/pixxel_ndvi_portfolio.png)
 
+### 7 Agriculture Indices Results [image:2]
+
+![NDVI Portfolio](results/satelite.jpeg)
+
+
 **Key Findings**:
 - **October 2024**: NDVI = 0.746 (Peak vegetative growth)
 - **November 2024**: NDVI = 0.690 (Normal maturation)
