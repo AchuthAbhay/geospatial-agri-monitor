@@ -39,34 +39,24 @@ Agricultural farmers cannot easily monitor crop health across large areas in rea
 
 ![NDVI Portfolio](results/pixxel_ndvi_portfolio.png)
 
+**Key Observations:**
+- **October 2024**: NDVI = **0.746** → Peak vegetative growth 🌱  
+- **November 2024**: NDVI = **0.690** → Normal maturation 🌾  
+- **Trend**: 5.6% decline in NDVI → Indicates healthy Rabi crop phenology ✓
+- 
+
 ### 7 Agriculture Indices Results [image:2]
 
 ![NDVI Portfolio](results/satelite.jpeg)
 
-
-**Key Findings**:
-🔍 NDVI Time Series (Hassan District)
-│
-├── Oct 2024: NDVI = 0.746 → Peak vegetative growth 🌱
-├── Nov 2024: NDVI = 0.690 → Normal maturation 🌾
-└── ✓ 5.6% decline = Healthy Rabi crop phenology
-
-📊 7-Index Agriculture Dashboard (Single Sentinel-2 Image)
-│
-├── Row 1: NDVI, NDMI, NDWI → Vegetation + Moisture
-├── Row 2: SAVI, EVI, CVI  → Soil-corrected + Chlorophyll
-└── Row 3: GNDVI           → Green biomass estimation
-
-🗺️ Spatial Patterns
-│
-├── 🔴 High values (25%): Healthy crops/forests
-├── 🟡 Moderate (50%): Growing fields/grasslands
-└── ⚪ Low (25%): Bare soil/urban areas
-
-✅ CONCLUSION: Production-ready multi-index pipeline
-   ✓ Perfect Rabi crop cycle confirmed
-   ✓ Comprehensive vegetation monitoring
-
+### 7 Indices Analyzed
+- **NDVI** – Normalized Difference Vegetation Index  
+- **NDMI** – Normalized Difference Moisture Index  
+- **NDWI** – Normalized Difference Water Index  
+- **SAVI** – Soil Adjusted Vegetation Index  
+- **EVI** – Enhanced Vegetation Index  
+- **CVI** – Crop Vegetation Index  
+- **GNDVI** – Green NDVI  
 
 ```
 Green (NDVI > 0.6):  25% → Healthy crops & forests
